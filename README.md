@@ -22,6 +22,6 @@ It Monitors 4 Lithium Ion cells, preotects from Over vvoltage, Under voltage, ov
 2. Past `design.sv` in Design
 3. Paste `testbench.sv` in Testbench
 4. Select Icarus Verilog 12.0/Open EPWave after Run--> Run
-5. Expected: 'Waves generated: 0 error(s)'
+5. Expected: `Waves generated: 0 error(s)`
 ## Tools used
 Verilog, EDA Playground, EPWave, FSM Design, Power Electronics
