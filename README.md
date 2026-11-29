@@ -11,7 +11,7 @@ It Monitors 4 Lithium Ion cells, preotects from Over vvoltage, Under voltage, ov
 ## FSM STATES
 |State | Contactor| Balancing | Fault |
 |:-----|:--------|:-----------|:------|
-|Normal|On       | OFF        | 0     |
+|Normal|ON       | OFF        | 0     |
 |Balancing| ON   | ON         | 0     |
 |Fault | OFF     | OFF        | 1     |
 ## Files
@@ -19,7 +19,7 @@ It Monitors 4 Lithium Ion cells, preotects from Over vvoltage, Under voltage, ov
 - `testbench.sv` - Waveform testbench (EPWave)
 ## How to run
 1. Open EDA Playground
-2. Past `design.sv` in Design
+2. Paste `design.sv` in Design
 3. Paste `testbench.sv` in Testbench
 4. Select Icarus Verilog 12.0/Open EPWave after Run--> Run
 5. Expected: `Waves generated: 0 error(s)`
