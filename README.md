@@ -17,6 +17,7 @@ It Monitors 4 Lithium Ion cells, preotects from Over vvoltage, Under voltage, ov
 ## Files
 - `design.sv` - Main synthesizable RTL
 - `testbench.sv` - Waveform testbench (EPWave)
+- `WAVES.jpg` - Output of the code
 ## How to run
 1. Open EDA Playground
 2. Paste `design.sv` in Design
