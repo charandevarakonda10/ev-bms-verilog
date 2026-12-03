@@ -1,5 +1,5 @@
 # Verilog based 4-Cell Battery Management system for Electric Vehicles
-It Monitors 4 Lithium Ion cells, preotects from Over vvoltage, Under voltage, over temperature and does cell balancing
+It Monitors 4 Lithium Ion cells, protects from Over voltage, Under voltage, over temperature and does cell balancing
 ## Features
 1. 4-Cell Voltage monitoring (20mV/count)
 2. Over-Voltage protection (4.20V)
